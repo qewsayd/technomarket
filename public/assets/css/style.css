@@ -1,0 +1,77 @@
+/* ТехноМаркет — стили */
+
+body {
+    background-color: #f8f9fa;
+    font-size: 16px;
+    color: #212529;
+    line-height: 1.6;
+}
+
+/* Navbar active link */
+.navbar-nav .nav-link.active {
+    font-weight: 600;
+}
+
+/* Navbar — чёткий белый текст */
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255,255,255,0.9);
+    font-size: 15px;
+}
+.navbar-dark .navbar-brand {
+    font-size: 20px;
+    color: #fff;
+}
+
+/* Карточки товаров — одинаковая высота изображения */
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Плавное увеличение карточки при наведении */
+.card {
+    transition: box-shadow 0.2s;
+}
+.card:hover {
+    box-shadow: 0 4px 18px rgba(0,0,0,0.13);
+}
+
+/* Слайдер — контрастные стрелки */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0,0,0,0.55);
+    border-radius: 50%;
+    padding: 15px;
+}
+
+/* Таблица характеристик */
+.table th {
+    background-color: #f1f3f5;
+    white-space: nowrap;
+    font-weight: 600;
+}
+
+/* Заголовки */
+h1, h2, h3, h4, h5 {
+    color: #1a1a2e;
+    letter-spacing: -0.01em;
+}
+
+/* Breadcrumb */
+.breadcrumb-item a {
+    text-decoration: none;
+}
+
+/* Форма — более крупные подписи */
+.form-label {
+    font-weight: 500;
+    color: #333;
+}
+
+/* Алерт-подсказка */
+.alert code {
+    font-size: 13px;
+    background: rgba(0,0,0,0.07);
+    padding: 1px 5px;
+    border-radius: 3px;
+}
